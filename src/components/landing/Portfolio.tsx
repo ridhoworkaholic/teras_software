@@ -17,11 +17,12 @@ const TABS: {
     label: "Apps",
     description: "Mobile products built for real users",
   },
-  // {
-  //   id: "ui",
-  //   label: "UI Design",
-  //   description: "Interfaces designed with purpose",
-  // },
+  {
+    id: "automation",
+    label: "Automations",
+    description:
+      "AI-powered workflows that connect tools and automate repetitive business processes.",
+  },
 ];
 
 function ProjectImages({ images, title }: { images: string[]; title: string }) {
@@ -373,8 +374,7 @@ export function Portfolio() {
               md:leading-8
             "
           >
-            Explore selected websites, mobile applications, and digital
-            interfaces developed by Teras Software for businesses, startups, and
+            Explore selected websites, mobile applications, and AI Automations developed by Teras Software for businesses, startups, and
             organizations.
           </p>
         </div>

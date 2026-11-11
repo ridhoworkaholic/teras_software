@@ -20,6 +20,12 @@ const TABS: {
     label: "Apps",
     description: "Mobile products built around real user needs.",
   },
+  {
+    id: "automation",
+    label: "Automations",
+    description:
+      "AI-powered workflows that connect tools and automate repetitive business processes.",
+  },
 ];
 
 function ProjectGallery({

@@ -151,8 +151,11 @@ export function Hero() {
               "
             >
               Teras Software membantu UMKM, startup, dan perusahaan membangun
-              website, digital products, dan sistem digital yang cepat, aman,
-              scalable, dan siap mendukung pertumbuhan bisnis.
+              website, digital products, serta sistem digital yang cepat, aman,
+              scalable, dan siap mendukung pertumbuhan bisnis. Kami juga
+              menghadirkan solusi AI Automation untuk mengintegrasikan berbagai
+              aplikasi, mengotomatisasi proses bisnis, dan mengurangi pekerjaan
+              manual agar operasional lebih efisien.
             </p>
 
             {/* CTA */}

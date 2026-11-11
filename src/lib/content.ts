@@ -1,4 +1,4 @@
-export type ProjectCategory = 'web' | 'app';
+export type ProjectCategory = "web" | "app" | "automation";
 
 export interface Project {
   id: string;
@@ -33,9 +33,10 @@ export interface FAQItem {
 }
 
 export const CONTACT = {
-  whatsapp: '6289629656884',
-  email: 'terasoftware10@gmail.com',
-  whatsappLink: 'https://wa.me/6289629656884?text=Halo, saya tertarik untuk berdiskusi tentang project.',
+  whatsapp: "6289629656884",
+  email: "terasoftware10@gmail.com",
+  whatsappLink:
+    "https://wa.me/6289629656884?text=Halo, saya tertarik untuk berdiskusi tentang project.",
 };
 
 export const PROJECTS: Project[] = [
@@ -49,6 +50,7 @@ export const PROJECTS: Project[] = [
     role: "Full Development",
     category: "web",
     images: ["/portfolio/Desktop_-_6.png"],
+    link: "https://www.zumbajakarta.com/",
   },
 
   {
@@ -81,138 +83,156 @@ export const PROJECTS: Project[] = [
     role: "Full Development",
     category: "web",
     images: ["/portfolio/Screenshot 2026-06-10 223826.png"],
+    link: "https://www.smayadika1jakarta.sch.id/",
   },
   // App Projects
   {
-    id: "app-dcm",
-    title: "DCM App",
+    id: "app-aralia",
+    title: "Aralia",
     description:
-      "Aplikasi diagnosis level diabetes — pengguna dapat mencatat riwayat medis, memantau indikator risiko, dan mendapat panduan diet harian.",
-    stack: ["Flutter", "Firebase"],
-    role: "Full Development",
+      "Aralia is an Employee Self-Service (ESS) mobile application developed for Pegadaian to simplify and digitize employee administrative processes. The application provides employees with convenient access to essential HR services, including attendance management, overtime submissions, leave requests, attendance confirmations, and employee resignation processes. By bringing these workflows into a single mobile application, Aralia helps streamline internal administrative processes and improve accessibility for employees.",
+    stack: ["Flutter"],
+    role: "Mobile Development",
     category: "app",
-    images: [
-      "/portfolio/Screenshot_2025-04-07_211641.png",
-      "/portfolio/Screenshot_2025-04-07_211806.png",
-      "/portfolio/Screenshot_2025-04-07_211833.png",
-    ],
+    images: ["/portfolio/aralia.png"],
   },
   {
-    id: "app-bookstore",
-    title: "Book Store",
+    id: "app-kamitolong",
+    title: "KamiTolong",
     description:
-      "Aplikasi untuk membeli buku secara online, lengkap dengan catalog, keranjang belanja, dan proses checkout.",
-    stack: ["Flutter", "REST API"],
-    role: "Full Development",
+      "KamiTolong is a service marketplace mobile application designed to connect people who need services with individuals or providers offering them. The platform simplifies the process of discovering, promoting, and communicating about services through a single digital ecosystem. Users can browse services based on categories and locations, publish service advertisements, and communicate directly with other users through an integrated real-time chat system. Release on Play Store and App Store",
+    stack: ["Flutter"],
+    role: "Mobile Development",
     category: "app",
-    images: [
-      "/portfolio/Screenshot_2025-06-29_141754.png",
-      "/portfolio/Screenshot_2025-06-29_141943.png",
-    ],
+    images: ["/portfolio/kt.png"],
+    link: "https://play.google.com/store/apps/details?id=com.kamitolong.mobile&pcampaignid=web_share",
   },
+
   {
-    id: "app-posyandu",
-    title: "Posyandu App",
+    id: "app-rodaroda",
+    title: "RodaRoda",
     description:
-      "Aplikasi pencatatan kesehatan remaja bulanan — petugas mencatat data, remaja dapat memantau tren kesehatan mereka setiap bulan.",
-    stack: ["Flutter", "Supabase"],
-    role: "Full Development",
+      "Roda-Roda is an automotive e-commerce platform specifically designed for purchasing and selling car spare parts. The platform aims to simplify the process of finding and purchasing automotive components through a digital shopping experience.",
+    stack: ["Flutter"],
+    role: "Mobile Development",
     category: "app",
-    images: ["/portfolio/Screenshot_2025-04-07_205048.png"],
+    images: ["/portfolio/rodaroda.png"],
+  },
+
+  {
+    id: "automation-aileads",
+    title: "AI Leads Management",
+    description:
+      "An AI-powered lead management workflow built with n8n to automate lead processing, analyze potential customers using Gemini AI, and organize lead data into Google Sheets and PostgreSQL for more efficient tracking and management.",
+    stack: ["n8n", "Javascript", "Postgres", "Google Sheet", "GeminiAI"],
+    role: "AI Automation",
+    category: "automation",
+    images: ["/portfolio/hero-banner.png"],
   },
 ];
 
 export const SERVICES: Service[] = [
   {
-    id: 'website',
-    title: 'Website Company Profile',
-    price: 'Rp 1.500.000',
-    description: 'Website profesional untuk bisnis Anda, sudah termasuk domain.',
+    id: "website",
+    title: "Website Company Profile",
+    price: "Rp 1.500.000",
+    description:
+      "Website profesional untuk bisnis Anda, sudah termasuk domain.",
     features: [
-      'Desain responsif (desktop & mobile)',
-      'Domain .com (1 tahun)',
-      'Hingga 5 halaman standar',
-      'Free maintenance 1 bulan',
-      'Integrasi WhatsApp',
+      "Desain responsif (desktop & mobile)",
+      "Domain .com (1 tahun)",
+      "Hingga 5 halaman standar",
+      "Free maintenance 1 bulan",
+      "Integrasi WhatsApp",
     ],
-    note: 'Tambah halaman setelah deploy = biaya tambahan',
+    note: "Tambah halaman setelah deploy = biaya tambahan",
   },
   {
-    id: 'ui-design',
-    title: 'UI Design',
-    price: 'Rp 500.000 – Rp 1.000.000',
-    description: 'Desain UI yang modern dan fokus pada user experience.',
+    id: "ai-automation",
+    title: "AI Automations",
+    price: "Sesuai Fitur",
+    description:
+      "Otomatisasi proses bisnis menggunakan n8n dan AI untuk mengurangi pekerjaan manual, mengintegrasikan berbagai aplikasi, serta meningkatkan efisiensi operasional bisnis.",
     features: [
-      'Desain di Figma',
-      'Revamp: Rp 500.000',
-      'From scratch: Rp 1.000.000',
-      'Maksimal 3x revisi setelah desain di-fix',
-      'Export assets siap development',
+      "Workflow automation menggunakan n8n",
+      "Integrasi REST API dan Webhook",
+      "Integrasi AI menggunakan Gemini AI atau OpenAI",
+      "Integrasi aplikasi seperti Google Sheets, Telegram, dan WhatsApp API",
+      "Setup dan konfigurasi workflow automation",
+      "Testing dan optimasi workflow",
+      "Basic error handling dan dokumentasi workflow",
     ],
   },
   {
-    id: 'android-app',
-    title: 'Aplikasi Android',
-    price: 'Sesuai Fitur',
-    description: 'Aplikasi Android custom sesuai kebutuhan bisnis Anda.',
+    id: "android-app",
+    title: "Aplikasi Android",
+    price: "Sesuai Fitur",
+    description: "Aplikasi Android custom sesuai kebutuhan bisnis Anda.",
     features: [
-      'Menggunakan Flutter',
-      'Rencana biaya detail di awal',
-      'Desain UI + Development',
-      'Dokumentasi teknis',
-      'Support deployment ke Play Store',
+      "Menggunakan Flutter",
+      "Rencana biaya detail di awal",
+      "Desain UI + Development",
+      "Dokumentasi teknis",
+      "Support deployment ke Play Store",
     ],
-    note: 'Tambah fitur di tengah development = biaya tambahan',
+    note: "Tambah fitur di tengah development = biaya tambahan",
   },
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [
   {
-    id: 'step-1',
-    title: 'Diskusi',
-    description: 'Ceritakan kebutuhan dan ide project Anda via WhatsApp atau meeting.',
+    id: "step-1",
+    title: "Diskusi",
+    description:
+      "Ceritakan kebutuhan dan ide project Anda via WhatsApp atau meeting.",
   },
   {
-    id: 'step-2',
-    title: 'Penawaran & Scope',
-    description: 'Saya kirimkan penawaran harga dan detail scope pekerjaan.',
+    id: "step-2",
+    title: "Penawaran & Scope",
+    description: "Saya kirimkan penawaran harga dan detail scope pekerjaan.",
   },
   {
-    id: 'step-3',
-    title: 'Pengerjaan',
-    description: 'Proses development dengan update progress berkala.',
+    id: "step-3",
+    title: "Pengerjaan",
+    description: "Proses development dengan update progress berkala.",
   },
   {
-    id: 'step-4',
-    title: 'Serah Terima',
-    description: 'Final review, revisi (jika ada), dan serah terima source code.',
+    id: "step-4",
+    title: "Serah Terima",
+    description:
+      "Final review, revisi (jika ada), dan serah terima source code.",
   },
 ];
 
 export const FAQ_ITEMS: FAQItem[] = [
   {
-    id: 'faq-1',
-    question: 'Bagaimana kebijakan revisi?',
-    answer: 'Website: revisi minor selama periode maintenance. UI Design: maksimal 3x revisi setelah desain di-fix. Aplikasi: sesuai kesepakatan di scope awal.',
+    id: "faq-1",
+    question: "Bagaimana kebijakan revisi?",
+    answer:
+      "Website: revisi minor selama periode maintenance. UI Design: maksimal 3x revisi setelah desain di-fix. Aplikasi: sesuai kesepakatan di scope awal.",
   },
   {
-    id: 'faq-2',
-    question: 'Berapa lama maintenance gratis?',
-    answer: 'Website company profile mendapat free maintenance 1 bulan setelah serah terima. Maintenance mencakup bug fix dan update minor.',
+    id: "faq-2",
+    question: "Berapa lama maintenance gratis?",
+    answer:
+      "Website company profile mendapat free maintenance 1 bulan setelah serah terima. Maintenance mencakup bug fix dan update minor.",
   },
   {
-    id: 'faq-3',
-    question: 'Bagaimana jika ingin menambah fitur/halaman?',
-    answer: 'Penambahan fitur atau halaman di luar scope awal akan dikenakan biaya tambahan. Harga akan dikomunikasikan sebelum pengerjaan.',
+    id: "faq-3",
+    question: "Bagaimana jika ingin menambah fitur/halaman?",
+    answer:
+      "Penambahan fitur atau halaman di luar scope awal akan dikenakan biaya tambahan. Harga akan dikomunikasikan sebelum pengerjaan.",
   },
   {
-    id: 'faq-4',
-    question: 'Metode pembayaran seperti apa?',
-    answer: 'Pembayaran via transfer bank. Biasanya 50% di awal, 50% setelah serah terima. Bisa dinegosiasikan sesuai project.',
+    id: "faq-4",
+    question: "Metode pembayaran seperti apa?",
+    answer:
+      "Pembayaran via transfer bank. Biasanya 50% di awal, 50% setelah serah terima. Bisa dinegosiasikan sesuai project.",
   },
   {
-    id: 'faq-5',
-    question: 'Berapa estimasi waktu pengerjaan?',
-    answer: 'Website: 1–2 minggu. UI Design: 3–7 hari. Aplikasi: sesuai kompleksitas fitur, estimasi akan dijelaskan di penawaran.',
+    id: "faq-5",
+    question: "Berapa estimasi waktu pengerjaan?",
+    answer:
+      "Website: 1–2 minggu. UI Design: 3–7 hari. Aplikasi: sesuai kompleksitas fitur, estimasi akan dijelaskan di penawaran.",
   },
 ];

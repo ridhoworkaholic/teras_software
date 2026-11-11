@@ -5,15 +5,15 @@ import { CONTACT } from "../../lib/content";
 const FOOTER_SERVICES = [
   {
     label: "Website Development",
-    href: "/service",
+    href: "/service/jasa-pembuatan-website-umkm",
   },
   {
-    label: "UI/UX Design",
-    href: "/service",
+    label: "AI Automations",
+    href: "/service/jasa-ai-automation",
   },
   {
     label: "App Development",
-    href: "/service",
+    href: "/service/jasa-pembuatan-aplikasi-pos",
   },
 ];
 

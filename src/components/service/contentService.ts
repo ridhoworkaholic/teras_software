@@ -1,5 +1,5 @@
 import type { ElementType } from "react";
-import { Layers3, Smartphone } from "lucide-react";
+import { Layers3, Settings2, Smartphone } from "lucide-react";
 
 export type Service = {
   number: string;
@@ -269,178 +269,252 @@ export const SERVICES: Service[] = [
 
   {
     number: "02",
-    title: "UI/UX Design",
-    slug: "jasa-design-website",
+    title: "AI Automation",
+    slug: "jasa-ai-automation",
 
     description:
-      "Clear and intuitive digital experiences that help people understand your business and take action.",
+      "Automate repetitive business processes, connect multiple applications, and build intelligent AI-powered workflows with n8n to improve operational efficiency.",
 
     features: [
-      "Clear information architecture",
-      "Intuitive user journeys",
-      "Premium visual design",
+      "Business Process Automation",
+      "AI-Powered Workflow Integration",
+      "API and Third-Party Application Integration",
     ],
 
-    icon: Smartphone,
+    icon: Settings2,
 
     seo: {
-      title: "Jasa Design UI/UX Website & Aplikasi Profesional",
+      title: "Jasa n8n AI Automation & Workflow Automation untuk Bisnis",
       description:
-        "Jasa design UI/UX yang fokus pada pengalaman pengguna, membantu produk digital Anda lebih mudah digunakan dan meningkatkan konversi.",
+        "Jasa AI Automation menggunakan n8n untuk mengotomatisasi proses bisnis, mengintegrasikan berbagai aplikasi, membangun AI chatbot, dan meningkatkan efisiensi operasional.",
       keywords: [
-        "jasa design website",
-        "jasa ui ux design",
-        "desain aplikasi",
-        "user experience design",
-        "user interface design",
+        "jasa n8n automation",
+        "jasa AI automation",
+        "workflow automation",
+        "jasa otomatisasi bisnis",
+        "n8n workflow development",
+        "AI chatbot integration",
+        "business process automation",
+        "integrasi API otomatis",
+        "AI agent development",
       ],
     },
 
     hero: {
-      eyebrow: "UI/UX Design",
-      title: "Desain UI/UX yang Membuat Produk Digital Lebih Mudah Digunakan",
+      eyebrow: "n8n & AI Automation",
+      title: "Otomatisasi Proses Bisnis dengan AI dan Workflow Automation",
       description:
-        "Kami merancang pengalaman digital yang jelas, intuitif, dan memiliki visual yang profesional agar pengguna dapat memahami produk dan menyelesaikan tujuan mereka dengan lebih mudah.",
+        "Bangun workflow automation yang menghubungkan berbagai aplikasi, mengurangi pekerjaan manual, dan memanfaatkan AI untuk membantu bisnis bekerja lebih cepat, efisien, dan terstruktur.",
     },
 
     overview: {
-      title: "Design yang berangkat dari kebutuhan pengguna",
+      title: "Otomatisasi bisnis yang dimulai dari kebutuhan nyata",
       description:
-        "Kami menggabungkan kebutuhan bisnis dengan kebutuhan pengguna untuk menghasilkan interface yang tidak hanya terlihat bagus tetapi juga memiliki pengalaman penggunaan yang jelas.",
+        "Kami membantu bisnis mengidentifikasi proses yang dapat diotomatisasi, mengintegrasikan berbagai tools dan sistem menggunakan n8n, serta menghadirkan solusi berbasis AI untuk menyederhanakan pekerjaan operasional sehari-hari.",
     },
 
     introduction: {
-      title: "Kenapa UI/UX Design Penting untuk Produk Digital",
+      title: "Kenapa Bisnis Membutuhkan AI Automation",
       paragraphs: [
-        "Design yang buruk membuat pengguna kesulitan memahami cara menggunakan produk, sehingga berpotensi meningkatkan bounce rate dan menurunkan konversi.",
-        "Dengan pendekatan user-centered design, produk digital dapat dirancang agar lebih intuitif, konsisten, dan selaras dengan tujuan bisnis maupun kebutuhan pengguna.",
+        "Banyak proses operasional bisnis masih dilakukan secara manual, mulai dari memindahkan data antar aplikasi, memproses pesanan, mengirim notifikasi, hingga membuat laporan. Proses berulang seperti ini menghabiskan waktu, meningkatkan risiko human error, dan menghambat produktivitas tim.",
+        "Dengan workflow automation menggunakan n8n dan integrasi AI, berbagai proses tersebut dapat berjalan secara otomatis. Sistem dapat menghubungkan aplikasi, memproses informasi, menjalankan tugas berdasarkan kondisi tertentu, dan membantu tim mengambil keputusan dengan lebih efisien.",
       ],
     },
 
     problems: [
       {
-        title: "Alur Pengguna yang Membingungkan",
+        title: "Pekerjaan Operasional Terlalu Manual",
         description:
-          "Pengguna kesulitan menemukan informasi atau menyelesaikan tugas karena alur interface yang tidak jelas.",
+          "Tim menghabiskan banyak waktu untuk melakukan pekerjaan berulang seperti input data, memperbarui status pesanan, mengirim notifikasi, dan membuat laporan.",
       },
       {
-        title: "Tampilan Tidak Konsisten",
+        title: "Aplikasi Tidak Saling Terintegrasi",
         description:
-          "Tanpa design system, tampilan antar halaman sering terlihat tidak seragam dan kurang profesional.",
+          "Data tersebar di berbagai platform sehingga tim harus memindahkan informasi secara manual antara spreadsheet, CRM, database, dan aplikasi bisnis lainnya.",
       },
       {
-        title: "Sulit Divalidasi Sebelum Development",
+        title: "Sulit Mengelola Data dalam Jumlah Besar",
         description:
-          "Tanpa prototype, ide desain sulit diuji dan berpotensi menimbulkan revisi besar saat sudah masuk development.",
+          "Proses membaca, mengelompokkan, dan menganalisis informasi secara manual membutuhkan waktu serta berpotensi menimbulkan kesalahan.",
+      },
+      {
+        title: "Respons Pelanggan Tidak Efisien",
+        description:
+          "Pertanyaan pelanggan, permintaan informasi, dan proses follow-up masih bergantung pada respons manual sehingga berisiko memperlambat pelayanan.",
       },
     ],
 
     solutions: [
       {
-        title: "Riset Pengguna dan Bisnis",
+        title: "Automated Business Workflows",
         description:
-          "Kami memulai dengan memahami target pengguna, kompetitor, dan tujuan bisnis sebelum masuk ke tahap desain.",
+          "Kami membangun workflow otomatis menggunakan n8n untuk menangani proses berulang seperti pengolahan pesanan, pembaruan data, notifikasi, dan pembuatan laporan.",
       },
       {
-        title: "Design System yang Konsisten",
+        title: "Seamless API Integration",
         description:
-          "Komponen visual disusun secara sistematis agar tampilan tetap konsisten di seluruh produk.",
+          "Menghubungkan berbagai aplikasi dan layanan melalui REST API, webhook, dan integrasi pihak ketiga agar data dapat mengalir secara otomatis.",
       },
       {
-        title: "Prototype Interaktif",
+        title: "AI-Powered Data Processing",
         description:
-          "Prototype dibuat untuk mensimulasikan pengalaman pengguna sebelum masuk ke tahap development.",
+          "Memanfaatkan AI untuk membantu membaca dokumen, mengklasifikasikan informasi, merangkum data, dan memproses input berdasarkan instruksi yang diberikan.",
+      },
+      {
+        title: "Intelligent Chatbot & AI Agent",
+        description:
+          "Membangun chatbot dan AI agent yang dapat membantu menjawab pertanyaan, mengambil informasi dari sumber data, dan menjalankan workflow sesuai kebutuhan bisnis.",
       },
     ],
 
     featuresDetail: [
       {
-        title: "Wireframe Terstruktur",
+        title: "Workflow Automation dengan n8n",
         description:
-          "Struktur halaman disusun terlebih dahulu agar alur informasi jelas sebelum masuk ke visual design.",
+          "Membangun workflow otomatis berdasarkan trigger, kondisi, dan alur proses bisnis untuk mengurangi pekerjaan manual dan meningkatkan konsistensi operasional.",
       },
       {
-        title: "Visual Design Modern",
+        title: "AI Agent & Chatbot Integration",
         description:
-          "Tampilan interface dirancang agar sesuai dengan karakter brand dan kebutuhan target pengguna.",
+          "Mengintegrasikan model AI ke dalam workflow untuk memahami pertanyaan, memproses informasi, dan membantu menjalankan tugas bisnis secara otomatis.",
       },
       {
-        title: "Prototype Siap Handoff",
+        title: "API & Application Integration",
         description:
-          "Prototype disiapkan agar mudah dipahami dan diimplementasikan oleh tim development.",
+          "Menghubungkan sistem internal dan aplikasi pihak ketiga menggunakan REST API, webhook, serta berbagai integrasi yang tersedia di n8n.",
+      },
+      {
+        title: "Automated Data Processing",
+        description:
+          "Mengotomatisasi pengumpulan, validasi, transformasi, dan distribusi data dari berbagai sumber ke sistem yang dibutuhkan.",
+      },
+      {
+        title: "Automated Notification",
+        description:
+          "Mengirim notifikasi dan pembaruan informasi secara otomatis melalui platform komunikasi seperti Telegram, WhatsApp API, atau email.",
+      },
+      {
+        title: "Business Reporting Automation",
+        description:
+          "Mengumpulkan dan mengolah data secara berkala untuk menghasilkan laporan operasional harian, mingguan, maupun bulanan.",
       },
     ],
 
     benefits: [
       {
-        title: "User-Centered Design",
+        title: "Reduce Manual Work",
         description:
-          "Desain dibuat berdasarkan kebutuhan, perilaku, dan tujuan pengguna.",
+          "Mengurangi pekerjaan berulang sehingga tim dapat lebih fokus pada aktivitas yang memberikan nilai lebih bagi bisnis.",
       },
       {
-        title: "Clear User Journey",
+        title: "Improve Operational Efficiency",
         description:
-          "Setiap alur dirancang agar pengguna dapat memahami langkah berikutnya dengan mudah.",
+          "Mempercepat proses bisnis melalui workflow yang terstruktur dan dapat berjalan secara otomatis.",
       },
       {
-        title: "Consistent Interface",
+        title: "Connected Business Systems",
         description:
-          "Design system membantu menjaga konsistensi visual di seluruh produk.",
+          "Mengintegrasikan berbagai aplikasi dan sumber data dalam satu alur kerja yang saling terhubung.",
+      },
+      {
+        title: "More Consistent Processes",
+        description:
+          "Mengurangi human error dengan proses otomatis yang mengikuti aturan dan kondisi bisnis yang telah ditentukan.",
+      },
+      {
+        title: "Scalable Automation",
+        description:
+          "Workflow dapat dikembangkan dan disesuaikan seiring bertambahnya kebutuhan serta kompleksitas bisnis.",
       },
     ],
 
     process: [
       {
         number: "01",
-        title: "Research",
+        title: "Business Discovery",
         description:
-          "Memahami bisnis, pengguna, kompetitor, dan kebutuhan produk.",
+          "Memahami proses bisnis, mengidentifikasi pekerjaan berulang, dan menentukan kebutuhan otomatisasi yang paling berdampak.",
       },
       {
         number: "02",
-        title: "Wireframe",
+        title: "Workflow Design",
         description:
-          "Menyusun struktur dan alur halaman sebelum masuk ke visual design.",
+          "Merancang alur otomatisasi, menentukan trigger, kondisi, integrasi aplikasi, serta penggunaan AI jika diperlukan.",
       },
       {
         number: "03",
-        title: "UI Design",
+        title: "Development & Integration",
         description:
-          "Membuat visual interface yang modern dan sesuai dengan brand.",
+          "Membangun workflow menggunakan n8n, mengintegrasikan API dan layanan pihak ketiga, serta mengembangkan logika otomatisasi sesuai kebutuhan.",
       },
       {
         number: "04",
-        title: "Prototype",
+        title: "Testing & Deployment",
         description:
-          "Membuat prototype interaktif untuk mensimulasikan pengalaman pengguna.",
+          "Melakukan pengujian workflow, menangani skenario error, mengoptimalkan proses, dan melakukan deployment agar siap digunakan.",
       },
     ],
 
-    technologies: ["Figma", "Adobe XD", "Design Systems"],
+    technologies: [
+      "n8n",
+      "OpenAI API",
+      "REST API",
+      "Webhooks",
+      "JavaScript",
+      "Telegram Bot API",
+      "WhatsApp API",
+      "Google Sheets",
+      "PostgreSQL",
+      "Firebase",
+    ],
 
     idealFor: [
-      "Startup yang membutuhkan validasi desain produk",
-      "Bisnis yang ingin merevitalisasi tampilan produk digital",
-      "Tim product yang membutuhkan design system yang konsisten",
+      "UMKM yang ingin mengotomatisasi proses operasional bisnis",
+      "Perusahaan yang ingin mengintegrasikan berbagai aplikasi dan sistem",
+      "Tim sales dan customer service yang membutuhkan chatbot dan otomatisasi follow-up",
+      "Bisnis yang ingin mengotomatisasi pemrosesan pesanan dan laporan",
+      "Startup yang ingin membangun AI-powered workflows",
+      "Perusahaan yang ingin mengurangi pekerjaan administratif manual",
     ],
 
     faq: [
       {
-        question: "Apakah hanya menerima desain website?",
+        question: "Apa itu n8n dan bagaimana cara kerjanya?",
         answer:
-          "Tidak. UI/UX design dapat digunakan untuk website, mobile application, maupun digital product lainnya.",
+          "n8n adalah platform workflow automation yang memungkinkan berbagai aplikasi dan layanan saling terhubung melalui alur kerja otomatis. Workflow dapat dijalankan berdasarkan trigger, jadwal, webhook, atau kondisi tertentu tanpa harus memproses setiap langkah secara manual.",
       },
       {
-        question: "Apakah prototype interaktif termasuk?",
+        question: "Apakah layanan ini hanya menggunakan AI?",
         answer:
-          "Ya. Prototype interaktif dapat dibuat untuk membantu proses validasi dan handoff kepada developer.",
+          "Tidak. Kami juga menyediakan workflow automation tanpa AI, seperti integrasi API, sinkronisasi data, notifikasi otomatis, dan pembuatan laporan. AI digunakan apabila memang dapat memberikan manfaat tambahan pada proses bisnis.",
+      },
+      {
+        question:
+          "Apakah n8n bisa diintegrasikan dengan aplikasi yang sudah saya gunakan?",
+        answer:
+          "Bisa. n8n dapat menghubungkan berbagai layanan melalui integrasi yang tersedia, REST API, dan webhook. Ketersediaan integrasi akan disesuaikan dengan aplikasi dan akses API yang dimiliki.",
+      },
+      {
+        question: "Apakah bisa membuat AI chatbot untuk bisnis?",
+        answer:
+          "Ya. Kami dapat membangun chatbot berbasis AI yang terintegrasi dengan platform komunikasi dan sumber data bisnis untuk membantu menjawab pertanyaan, memberikan informasi, serta menjalankan workflow tertentu.",
+      },
+      {
+        question: "Apakah workflow dapat berjalan otomatis selama 24 jam?",
+        answer:
+          "Bisa, selama infrastruktur n8n dan layanan yang terhubung berjalan dengan baik. Kami juga dapat membantu menyiapkan konfigurasi deployment, error handling, dan monitoring sesuai kebutuhan.",
+      },
+      {
+        question: "Apakah tersedia layanan maintenance?",
+        answer:
+          "Ya. Layanan maintenance dapat mencakup pemantauan workflow, penanganan error, penyesuaian integrasi API, dan pengembangan workflow baru sesuai kebutuhan bisnis.",
       },
     ],
 
     cta: {
-      title: "Ingin Meningkatkan Pengalaman Pengguna Produk Anda?",
+      title: "Siap Mengotomatisasi Proses Bisnis Anda?",
       description:
-        "Mari diskusikan kebutuhan desain produk digital Anda bersama tim kami.",
+        "Ceritakan proses bisnis yang ingin Anda otomatisasi. Kami akan membantu merancang solusi n8n dan AI automation yang sesuai dengan kebutuhan operasional bisnis Anda.",
       button: "Konsultasi Sekarang",
     },
   },
