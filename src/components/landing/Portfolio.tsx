@@ -194,7 +194,7 @@ function ProjectCard({ project }: { project: (typeof PROJECTS)[number] }) {
               ? "Website"
               : project.category === "app"
                 ? "Mobile App"
-                : "UI Design"}
+                : "Automation"}
           </span>
 
           {project.link && (

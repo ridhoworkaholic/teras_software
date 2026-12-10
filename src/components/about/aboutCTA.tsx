@@ -1,3 +1,5 @@
+import { CONTACT } from "../../lib/content";
+
 export default function AboutCTA() {
   return (
     <section className="px-6 pb-6 sm:px-8 sm:pb-8">
@@ -28,7 +30,9 @@ export default function AboutCTA() {
 
             <div>
               <a
-                href="/contact"
+                href={CONTACT.whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-4 rounded-lg bg-[#d9c1a0] px-6 py-3.5 text-sm font-medium text-[#111] transition-transform hover:-translate-y-0.5"
               >
                 Start Your Project

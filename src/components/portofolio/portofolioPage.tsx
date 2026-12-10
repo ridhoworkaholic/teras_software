@@ -1,8 +1,13 @@
-import { ArrowUpRight, ChevronLeft, ChevronRight, Layers3 } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  Layers3,
+  MessageCircle,
+} from "lucide-react";
 import { useState } from "react";
-import { Link } from "react-router-dom";
 
-import { PROJECTS, type ProjectCategory } from "../../lib/content";
+import { CONTACT, PROJECTS, type ProjectCategory } from "../../lib/content";
 import { Nav } from "../landing";
 
 const TABS: {
@@ -314,7 +319,7 @@ export default function WorkPage() {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <Nav/>
+      <Nav />
       <section
         aria-labelledby="work-page-title"
         className="
@@ -684,7 +689,7 @@ export default function WorkPage() {
             Tell us what you're building and where you want your business to go.
           </p>
 
-          <Link
+          {/* <Link
             to="/contact"
             className="
               mt-8
@@ -704,7 +709,30 @@ export default function WorkPage() {
           >
             Start a project
             <ArrowUpRight size={16} strokeWidth={1.7} aria-hidden="true" />
-          </Link>
+          </Link> */}
+          <a
+            href={CONTACT.whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="
+              mt-8
+              inline-flex
+              items-center
+              gap-3
+              rounded-md
+              bg-[#d8b47a]
+              px-6
+              py-3.5
+              text-sm
+              font-medium
+              text-[#11151b]
+              transition-transform
+              hover:-translate-y-0.5
+            "
+          >
+            <MessageCircle size={17} strokeWidth={1.6} aria-hidden="true" />
+            Start on WhatsApp
+          </a>
         </div>
       </section>
     </main>

@@ -33,10 +33,10 @@ export interface FAQItem {
 }
 
 export const CONTACT = {
-  whatsapp: "6289629656884",
+  whatsapp: "628971693954",
   email: "terasoftware10@gmail.com",
   whatsappLink:
-    "https://wa.me/6289629656884?text=Halo, saya tertarik untuk berdiskusi tentang project.",
+    "https://wa.me/628971693954?text=Halo, saya tertarik untuk berdiskusi tentang project.",
 };
 
 export const PROJECTS: Project[] = [

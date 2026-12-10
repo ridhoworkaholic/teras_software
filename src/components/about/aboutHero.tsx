@@ -1,3 +1,5 @@
+import { CONTACT } from "../../lib/content";
+
 const principles = [
   {
     number: "01",
@@ -24,7 +26,6 @@ const principles = [
 export default function AboutHero() {
   return (
     <section className="relative overflow-hidden bg-[#0c0c0c] text-white">
-
       {/* Ambient background */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="absolute -right-32 top-0 h-[500px] w-[500px] rounded-full bg-[#d9c1a0]/[0.035] blur-[120px]" />
@@ -51,7 +52,9 @@ export default function AboutHero() {
 
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
-                href="/contact"
+                href={CONTACT.whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-4 rounded-lg bg-[#d9c1a0] px-6 py-3.5 text-sm font-medium text-[#111] transition-transform hover:-translate-y-0.5"
               >
                 Let's Build Your Digital Foundation
@@ -59,7 +62,7 @@ export default function AboutHero() {
               </a>
 
               <a
-                href="/work"
+                href="/works"
                 className="inline-flex items-center justify-center gap-3 rounded-lg px-6 py-3.5 text-sm text-white/75 transition-colors hover:text-white"
               >
                 See Our Work
