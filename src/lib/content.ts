@@ -129,6 +129,28 @@ export const PROJECTS: Project[] = [
     category: "automation",
     images: ["/portfolio/hero-banner.png"],
   },
+
+  {
+    id: "automation-cvscreening",
+    title: "AI CV Screening Automations",
+    description:
+      "An intelligent AI-powered recruitment automation system built with n8n and Google Gemini AI to streamline the hiring process. This automated CV screening workflow analyzes resumes, extracts candidate skills and work experience, evaluates applicants against job requirements, and automatically ranks candidates based on qualification scores. Qualified candidates receive automated interview invitations with Google Meet links through an integrated Google Calendar and email workflow, helping businesses reduce manual HR tasks and accelerate candidate selection.",
+    stack: ["n8n", "Javascript", "Postgres", "Google Sheet", "GeminiAI"],
+    role: "AI Automation",
+    category: "automation",
+    images: ["/portfolio/cv_screening.png"],
+  },
+
+  {
+    id: "automation-chatbotai",
+    title: "AI Chat Bot",
+    description:
+      "An AI-powered WhatsApp chatbot solution developed using n8n and Google Gemini AI to automate customer service, business inquiries, and order management. This intelligent WhatsApp automation workflow understands customer messages, provides automated responses to product and service inquiries, retrieves product details, prices, and stock availability from Google Sheets, and processes customer orders automatically. By combining conversational AI with automated business workflows, this solution helps businesses improve customer engagement, reduce repetitive manual tasks, and deliver faster customer support around the clock.",
+    stack: ["n8n", "Javascript", "Postgres", "Google Sheet", "GeminiAI"],
+    role: "AI Automation",
+    category: "automation",
+    images: ["/portfolio/chat_bot.png"],
+  },
 ];
 
 export const SERVICES: Service[] = [
